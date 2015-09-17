@@ -67,6 +67,8 @@ Administration:
 
 Offline players are supported. To specify use of an offline player, prefix the name with `$` and specify the **entire** length of the name.
 
+The `*` wildcard is supported for `/bring` to select all players.
+
 ## View Inventory
 
 * `/viewinv <target>`
