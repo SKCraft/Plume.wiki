@@ -81,6 +81,8 @@ Offline players are supported. To specify use of an offline player, prefix the n
 * Baubles and other inventories are not yet supported.
 * Putting anything outside those aforementioned slots will cause the loss of that item.
 
+The player that owns the inventory that you are viewing can log on or off while you are viewing the inventory and changes that you make will still persist (and changes from the player will appear in your view too). If the player is online, your item transfers are immediately apparent. On the other hand, if the player is offline, your changes will only be saved once you've closed the inventory. If the player logs on while you are making changes, the changes will be applied at that moment (to the player directly and not directly to the player data file).
+
 ## BackTrack
 
 * `/bt search <parameters...>`
