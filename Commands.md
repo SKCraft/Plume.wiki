@@ -125,13 +125,15 @@ It is currently not possible to negate all the parameters yet.
 
 ## Plume
 
-* `/plume reload`
+* `/plume reload` — reloads config and data
 
 ## Restarts
 
 * `/restart <timeout>` or `/shutdown <timeout>`
 
+To abort, use `abort` for the timeout.
+
 ## Spawns
 
-* `/setspawn`
-* `/spawn <player>`
+* `/setspawn` — sets the world's spawn
+* `/spawn <player>` — teleports the given player to the spawn **of the world the given player is in**, not the spawn of the main world or the world that the command's user is in
