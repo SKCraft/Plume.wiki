@@ -1,6 +1,6 @@
 ## For Players
 
-* [[Anytime Sleep]] — let players set their bed spawnp oint at any time of day
+* [[Anytime Sleep]] — let players set their bed spawn point at any time of day
 * [[Chat Channels]] — players can join a private chat channel
 * [[EnderPearl Homes]]  — players can teleport to their bed or spawn with Enderpearls
 * [[FancyName]] — picks a random name color for each player in chat to improve readability
